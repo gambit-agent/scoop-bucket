@@ -1,0 +1,34 @@
+{
+    "version": "0.27.0",
+    "description": "Fast coding agent for the terminal, written in Blood",
+    "homepage": "https://github.com/gambit-agent/gambit",
+    "license": "MIT",
+    "notes": [
+        "Start it in a project with: gambit",
+        "Get new versions with \"scoop update gambit\", not with \"gambit update\".",
+        "Gambit runs commands in Git Bash. If you do not have it: scoop install git"
+    ],
+    "suggest": {
+        "Git": "git"
+    },
+    "architecture": {
+        "64bit": {
+            "url": "https://github.com/gambit-agent/gambit/releases/download/v0.27.0/gambit-windows-x64.exe#/gambit.exe",
+            "hash": "449d4a8dab562eff3898c5ab68c3c60e9c3cd307da95f934a8f113e302a860e3"
+        }
+    },
+    "bin": "gambit.exe",
+    "checkver": {
+        "github": "https://github.com/gambit-agent/gambit"
+    },
+    "autoupdate": {
+        "architecture": {
+            "64bit": {
+                "url": "https://github.com/gambit-agent/gambit/releases/download/v$version/gambit-windows-x64.exe#/gambit.exe",
+                "hash": {
+                    "url": "https://github.com/gambit-agent/gambit/releases/download/v$version/SHA256SUMS"
+                }
+            }
+        }
+    }
+}
