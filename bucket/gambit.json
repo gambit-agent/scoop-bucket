@@ -1,5 +1,5 @@
 {
-    "version": "0.27.0",
+    "version": "0.27.1",
     "description": "Fast coding agent for the terminal, written in Blood",
     "homepage": "https://github.com/gambit-agent/gambit",
     "license": "MIT",
@@ -13,8 +13,8 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://github.com/gambit-agent/gambit/releases/download/v0.27.0/gambit-windows-x64.exe#/gambit.exe",
-            "hash": "449d4a8dab562eff3898c5ab68c3c60e9c3cd307da95f934a8f113e302a860e3"
+            "url": "https://github.com/gambit-agent/gambit/releases/download/v0.27.1/gambit-windows-x64.exe#/gambit.exe",
+            "hash": "bc0a0995a1256f1d564675085371e4ff623a4e7fa59c020ab7e88227f838fca9"
         }
     },
     "bin": "gambit.exe",
